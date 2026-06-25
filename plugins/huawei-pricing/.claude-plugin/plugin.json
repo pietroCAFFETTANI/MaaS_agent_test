@@ -1,0 +1,15 @@
+{
+  "name": "huawei-pricing",
+  "version": "1.0.0",
+  "description": "Agente que navega no calculador de precos da Huawei Cloud, faz login, e extrai a tabela de modelos X1 da regiao LA-Sao Paulo1",
+  "author": {
+    "name": "Seu Nome",
+    "email": "seu-email@exemplo.com"
+  },
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    }
+  }
+}

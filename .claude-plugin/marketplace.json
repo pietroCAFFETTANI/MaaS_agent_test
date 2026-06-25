@@ -1,18 +1,23 @@
 {
   "name": "meu-marketplace",
   "owner": {
-    "name": "Pietro",
-    "email": "p.caffettani@gmail.com"
+    "name": "Seu Nome",
+    "email": "seu-email@exemplo.com"
   },
   "metadata": {
     "description": "Meu marketplace pessoal de agentes e skills",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "meu-agente",
       "source": "./plugins/meu-agente",
       "description": "Agente de exemplo: um resumidor + uma skill de resumo"
+    },
+    {
+      "name": "huawei-pricing",
+      "source": "./plugins/huawei-pricing",
+      "description": "Agente que acessa o calculador de precos da Huawei Cloud via Playwright e extrai a tabela de instancias X1"
     }
   ]
 }
